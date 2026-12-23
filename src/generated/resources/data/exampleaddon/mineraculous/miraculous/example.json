@@ -1,6 +1,8 @@
 {
-  "acceptable_slot": "brooch",
   "active_ability": "mineraculous:kamikotization",
+  "curios_slot_source": {
+    "identifier": "brooch"
+  },
   "customization_settings": {
     "mineraculous:transform_sound": "mineraculous:butterfly_transform"
   },

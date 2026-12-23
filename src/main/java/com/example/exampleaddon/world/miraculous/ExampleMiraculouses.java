@@ -11,6 +11,7 @@ import dev.thomasglasser.mineraculous.api.util.ColorPalette;
 import dev.thomasglasser.mineraculous.api.world.ability.Abilities;
 import dev.thomasglasser.mineraculous.api.world.ability.Ability;
 import dev.thomasglasser.mineraculous.api.world.ability.AbilityInstance;
+import dev.thomasglasser.mineraculous.api.world.inventory.slot.source.InventorySlotSource;
 import dev.thomasglasser.mineraculous.api.world.miraculous.Miraculous;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.data.worldgen.BootstrapContext;
@@ -44,8 +45,8 @@ public class ExampleMiraculouses {
                 Miraculous.builder(
                         // 1. ColorPalette: Theme colors used for UI/names (primary), essence/effects (secondary), and flash visuals (tertiary)
                         ColorPalette.of(0x00ffcc, 0x00b38f, 0x33ffd6),
-                        // 2. Curios slot: Which Curio accessory slot this Miraculous occupies (e.g., brooch, ring, necklace)
-                        MineraculousCuriosProvider.SLOT_BROOCH,
+                        // 2. Curios slot source: Which Curio accessory slot this Miraculous occupies (e.g., brooch, ring, necklace)
+                        InventorySlotSource.curio(MineraculousCuriosProvider.SLOT_BROOCH),
                         // 3. Tool/Weapon ItemStack: The item granted to the player when transformed
                         ExampleItems.EXAMPLE_JEWEL.toStack(),
                         // 4. Active Superpower Ability: The main ability triggered by the hero (e.g., Kamikotization, Cataclysm)
